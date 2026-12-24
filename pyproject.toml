@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-doctor"
+version = "0.1.0"
+description = "Diagnose and clean CSV files with standalone HTML health reports"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+csv-doctor = "csv_doctor:main"
+
+[tool.setuptools]
+py-modules = ["csv_doctor"]
